@@ -1,0 +1,419 @@
+{
+  "app": "afitc",
+  "approvedOn": "2026-10-11",
+  "sourcePage": "/Users/dave/.codex/visualizations/2026/10/11/01a12cf8-35d3-7f92-a383-15ee0df1920d/afitc-v2/afitc-v2.html",
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "elements": [
+    {
+      "id": "searching-sequential-scan",
+      "title": "Searching / grouping: image-only sequential scan (hero + 64/20 px glyphs)",
+      "ownerKey": "afitc.searching",
+      "ownerSelection": "image-only sequential scan (approved 2026-10-12)",
+      "kind": "animated",
+      "multicolor": true,
+      "sizes": {
+        "20": {
+          "selector": "[data-search-size=\"20\"]",
+          "displayPx": {
+            "width": 20,
+            "height": 20
+          },
+          "viewBox": "0 0 64 64",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": "20 pixel search glyph with three frames, two X symbols, and one O symbol"
+        },
+        "64": {
+          "selector": "[data-search-size=\"64\"]",
+          "displayPx": {
+            "width": 64,
+            "height": 64
+          },
+          "viewBox": "0 0 64 64",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": "64 pixel search glyph with three frames, two X symbols, and one O symbol"
+        },
+        "hero": {
+          "selector": "[data-testid=\"search-hero\"]",
+          "displayPx": {
+            "width": 208,
+            "height": 169
+          },
+          "viewBox": "0 6 64 52",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": "Three frames scanned left to right; two red X marks and one green O mark; illustrative only"
+        }
+      },
+      "colors": [
+        {
+          "layer": "compact-frame",
+          "prop": "stroke",
+          "cssVar": "--line",
+          "cssVarCandidates": [
+            "--line"
+          ],
+          "dark": "#3a4549",
+          "light": "#d0c9bd"
+        },
+        {
+          "layer": "compact-frame",
+          "prop": "stroke",
+          "cssVar": "--blue",
+          "cssVarCandidates": [
+            "--blue"
+          ],
+          "dark": "#7ec5e8",
+          "light": "#0f4c81"
+        },
+        {
+          "layer": "x",
+          "prop": "stroke",
+          "cssVar": "--red",
+          "cssVarCandidates": [
+            "--red"
+          ],
+          "dark": "#f18d7e",
+          "light": "#b83a30"
+        },
+        {
+          "layer": "o",
+          "prop": "stroke",
+          "cssVar": "--green",
+          "cssVarCandidates": [
+            "--green"
+          ],
+          "dark": "#9ddbc2",
+          "light": "#21604d"
+        }
+      ],
+      "a11yLabel": "64 pixel search glyph with three frames, two X symbols, and one O symbol",
+      "assets": {
+        "svg": {
+          "20": {
+            "dark": "assets/searching-sequential-scan-20-dark.svg",
+            "light": "assets/searching-sequential-scan-20-light.svg"
+          },
+          "64": {
+            "dark": "assets/searching-sequential-scan-64-dark.svg",
+            "light": "assets/searching-sequential-scan-64-light.svg"
+          },
+          "hero": {
+            "dark": "assets/searching-sequential-scan-hero-dark.svg",
+            "light": "assets/searching-sequential-scan-hero-light.svg"
+          }
+        },
+        "template": {},
+        "frames": {
+          "dark": "frames/searching-sequential-scan-dark.png",
+          "light": "frames/searching-sequential-scan-light.png"
+        }
+      },
+      "inkColors": [
+        "#3a4549",
+        "#7ec5e8",
+        "#f18d7e",
+        "#9ddbc2"
+      ],
+      "motion": {
+        "cycleMs": 1800,
+        "sampleTimesMs": [
+          0,
+          300,
+          599,
+          600,
+          900,
+          1199,
+          1200,
+          1500,
+          1799,
+          1800
+        ],
+        "auditSampleTimesMs": [
+          0,
+          300,
+          599,
+          600,
+          900,
+          1199,
+          1200,
+          1500,
+          1799,
+          1800
+        ],
+        "designContractTimesMs": [
+          0,
+          600,
+          1200,
+          1800,
+          2400
+        ],
+        "sampleTimesNote": "sampleTimesMs = audit times merged with the design-contract times, limited to one cycle (times past cycleMs only repeat the loop)",
+        "drivenBy": "js",
+        "seekSeed": 0,
+        "phases": [
+          {
+            "name": "left frame",
+            "startMs": 0,
+            "endMs": 600,
+            "easing": "linear",
+            "description": "frame 1 active; scan line y 14 -> 38 (hero only)"
+          },
+          {
+            "name": "middle frame",
+            "startMs": 600,
+            "endMs": 1200,
+            "easing": "linear",
+            "description": "frame 2 active"
+          },
+          {
+            "name": "right frame",
+            "startMs": 1200,
+            "endMs": 1800,
+            "easing": "linear",
+            "description": "frame 3 active; loop"
+          }
+        ],
+        "reducedMotion": "Reduced motion draws no active frame: all three frames idle, scan lines parked, X / O marks visible.",
+        "motionNote": null,
+        "animations": [],
+        "contract": {
+          "contractTimesMs": [
+            0,
+            600,
+            1200,
+            1800,
+            2400
+          ]
+        },
+        "auditVariant": "sequential-search",
+        "seekNote": "frames are captured with window.designReview.seek(t, 0) (generic Animation.currentTime fallback on Due Good/Argus); seed 0 makes t equal the cycle time on Wilted and Pantry, where the audit seed 42 would add 546 ms / 42 ms."
+      }
+    },
+    {
+      "id": "photo-stock",
+      "title": "Photo: stock SF Symbol",
+      "ownerKey": "afitc.photo",
+      "ownerSelection": "stock (photo)",
+      "kind": "stock",
+      "multicolor": false,
+      "sfSymbol": "photo",
+      "sizes": {},
+      "colors": [],
+      "a11yLabel": "Photo: stock SF Symbol",
+      "assets": {},
+      "notes": [
+        "Stock pick: use the system symbol; nothing is exported. The page shows it as data-stock=\"photo\" (64 and 20 px) beside two rejected tailored sketches, which are not exported."
+      ]
+    },
+    {
+      "id": "start-scan-portrait-scan-line",
+      "title": "Start scan: B Portrait frame with scan line",
+      "ownerKey": "afitc.start_scan",
+      "ownerSelection": "B portrait frame with scan line",
+      "kind": "static",
+      "multicolor": true,
+      "sizes": {
+        "20": {
+          "selector": "[data-option=\"scan-portrait\"] svg.action-icon.compact",
+          "displayPx": {
+            "width": 20,
+            "height": 20
+          },
+          "viewBox": "0 0 64 64",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": null
+        },
+        "64": {
+          "selector": "[data-option=\"scan-portrait\"] svg.action-icon:not(.compact)",
+          "displayPx": {
+            "width": 64,
+            "height": 64
+          },
+          "viewBox": "0 0 64 64",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": null
+        }
+      },
+      "colors": [
+        {
+          "layer": "rect",
+          "prop": "stroke",
+          "cssVar": "--muted",
+          "cssVarCandidates": [
+            "--muted"
+          ],
+          "dark": "#b8c0c1",
+          "light": "#57534d"
+        },
+        {
+          "layer": "circle",
+          "prop": "stroke",
+          "cssVar": "--muted",
+          "cssVarCandidates": [
+            "--muted"
+          ],
+          "dark": "#b8c0c1",
+          "light": "#57534d"
+        },
+        {
+          "layer": "path",
+          "prop": "stroke",
+          "cssVar": "--muted",
+          "cssVarCandidates": [
+            "--muted"
+          ],
+          "dark": "#b8c0c1",
+          "light": "#57534d"
+        },
+        {
+          "layer": "accent",
+          "prop": "stroke",
+          "cssVar": "--blue",
+          "cssVarCandidates": [
+            "--blue"
+          ],
+          "dark": "#7ec5e8",
+          "light": "#0f4c81"
+        }
+      ],
+      "a11yLabel": "Start scan: B Portrait frame with scan line",
+      "assets": {
+        "svg": {
+          "20": {
+            "dark": "assets/start-scan-portrait-scan-line-20-dark.svg",
+            "light": "assets/start-scan-portrait-scan-line-20-light.svg"
+          },
+          "64": {
+            "dark": "assets/start-scan-portrait-scan-line-64-dark.svg",
+            "light": "assets/start-scan-portrait-scan-line-64-light.svg"
+          }
+        },
+        "template": {},
+        "frames": {
+          "dark": "frames/start-scan-portrait-scan-line-dark.png",
+          "light": "frames/start-scan-portrait-scan-line-light.png"
+        }
+      },
+      "inkColors": [
+        "#b8c0c1",
+        "#7ec5e8"
+      ],
+      "a11yLabelSource": "title (page svg has no aria-label)"
+    },
+    {
+      "id": "review-decide-portrait-o-above-x",
+      "title": "Review possible matches: Revised B Decide (portrait frame, green O above red X)",
+      "ownerKey": "afitc.review",
+      "ownerSelection": "Revised B Decide: Start scan B portrait frame with green O above red X (approved 2026-10-12)",
+      "kind": "static",
+      "multicolor": true,
+      "sizes": {
+        "20": {
+          "selector": "[data-option=\"review-decide\"] svg.action-icon.compact",
+          "displayPx": {
+            "width": 20,
+            "height": 20
+          },
+          "viewBox": "0 0 64 64",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": null
+        },
+        "64": {
+          "selector": "[data-option=\"review-decide\"] svg.action-icon:not(.compact)",
+          "displayPx": {
+            "width": 64,
+            "height": 64
+          },
+          "viewBox": "0 0 64 64",
+          "outsideViewBox": false,
+          "markup": "own markup",
+          "a11yLabel": null
+        }
+      },
+      "colors": [
+        {
+          "layer": "rect",
+          "prop": "stroke",
+          "cssVar": "--muted",
+          "cssVarCandidates": [
+            "--muted"
+          ],
+          "dark": "#b8c0c1",
+          "light": "#57534d"
+        },
+        {
+          "layer": "circle",
+          "prop": "stroke",
+          "cssVar": "--muted",
+          "cssVarCandidates": [
+            "--muted"
+          ],
+          "dark": "#b8c0c1",
+          "light": "#57534d"
+        },
+        {
+          "layer": "path",
+          "prop": "stroke",
+          "cssVar": "--muted",
+          "cssVarCandidates": [
+            "--muted"
+          ],
+          "dark": "#b8c0c1",
+          "light": "#57534d"
+        },
+        {
+          "layer": "o",
+          "prop": "stroke",
+          "cssVar": "--green",
+          "cssVarCandidates": [
+            "--green"
+          ],
+          "dark": "#9ddbc2",
+          "light": "#21604d"
+        },
+        {
+          "layer": "x",
+          "prop": "stroke",
+          "cssVar": "--red",
+          "cssVarCandidates": [
+            "--red"
+          ],
+          "dark": "#f18d7e",
+          "light": "#b83a30"
+        }
+      ],
+      "a11yLabel": "Review possible matches: Revised B Decide (portrait frame, green O above red X)",
+      "assets": {
+        "svg": {
+          "20": {
+            "dark": "assets/review-decide-portrait-o-above-x-20-dark.svg",
+            "light": "assets/review-decide-portrait-o-above-x-20-light.svg"
+          },
+          "64": {
+            "dark": "assets/review-decide-portrait-o-above-x-64-dark.svg",
+            "light": "assets/review-decide-portrait-o-above-x-64-light.svg"
+          }
+        },
+        "template": {},
+        "frames": {
+          "dark": "frames/review-decide-portrait-o-above-x-dark.png",
+          "light": "frames/review-decide-portrait-o-above-x-light.png"
+        }
+      },
+      "inkColors": [
+        "#b8c0c1",
+        "#9ddbc2",
+        "#f18d7e"
+      ],
+      "a11yLabelSource": "title (page svg has no aria-label)"
+    }
+  ]
+}
