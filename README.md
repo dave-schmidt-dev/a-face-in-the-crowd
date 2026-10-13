@@ -63,6 +63,12 @@ The accumulated native phase gate uses the task set configured for that phase in
 
 Diagnostics accepts fixed event categories and aggregate nonnegative counts only. Warnings always write; debug events require `--debug`. Protected, backup-excluded diagnostics rotate at 64 KiB into at most three archives, in the app container. Names, paths, images, vectors and free-form errors have no logging API. Model weights, conversion products, private catalogs/vectors, SwiftPM caches and diagnostics are excluded from Git; the changelog remains public.
 
+## Permission and consent testing
+
+For permission-related signing, staging, and prompt troubleshooting, follow the [Apple Development & Testing Permissions Guide](../apple_developer/documents/apple-development-permissions.md).
+Automated tests and synthetic permission-state fixtures check app behavior but do not establish OS consent or access to the protected resource.
+Record any real permission-positive check as separate owner-attended acceptance evidence; this reference does not claim a workflow correction or live qualification.
+
 ## Versioning
 
 The first functional milestone will start at 0.1.0, with SemVer for documented workflow/catalog compatibility. The bootstrap app identifies itself as 0.1.0; it has no functional release. Pending changes stay under Unreleased.
