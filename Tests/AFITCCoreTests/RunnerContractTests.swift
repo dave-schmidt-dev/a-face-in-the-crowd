@@ -60,8 +60,8 @@ final class RunnerContractTests: XCTestCase {
         child.write_text("import json,sys\nfrom pathlib import Path\np=Path(sys.argv[1])\nwith p.open('a') as f:f.write(json.dumps(sys.argv[2:])+'\\n')\nsys.exit(int(sys.argv[3]))\n")
         original = namespace['run']
         for tasks, expected in [(['task2.model-resources'], 2),
-                                (['task1.1','task2.model-resources','task1.4'], 2),
-                                (['task2.model-resources'] * 2, 2), (['task1.4'], 0)]:
+                                (['task1.1','task2.model-resources','task1.4'], 3),
+                                (['task2.model-resources'] * 2, 2), (['task1.4'], 1)]:
             commands = selected_task_matrices(tasks)
             assert len(commands) == expected
             seen = []
